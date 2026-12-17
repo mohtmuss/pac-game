@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# your own training runs (the shipped AIs are in pretrained/)
+models/
+training_log.csv
